@@ -1,0 +1,6 @@
+◇ injected env (8) from .env // tip: ⌘ enable debugging { debug: true }
+✅ MongoDB connecté : localhost
+─────────────────────────────────────
+🚀 Server running on port 5000
+📡 API: http://localhost:5000
+─────────────────────────────────────
